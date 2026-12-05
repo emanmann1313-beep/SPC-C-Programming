@@ -1,0 +1,21 @@
+Experiment No. 19.
+
+Aim: Write program to Display Prime Numbers Between Intervals Using Function.
+
+Concept Used:
+
+1) Function: Reuses the prime checking logic.
+
+2) Return value: 1 indicates prime, 0 indicates not prime.
+
+3) Loop: Checks each number in the interval.
+
+Application: A number less than two is not prime. A divisor found during testing makes the function return immediately.
+
+Compilation and Execution:
+Step 1: Save the program as exp19.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp19.c -o exp19
+Step 4: Run the program:
+.\exp19.exe

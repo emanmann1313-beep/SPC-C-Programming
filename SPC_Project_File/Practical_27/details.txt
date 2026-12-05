@@ -1,0 +1,21 @@
+Experiment No. 27.
+
+Aim: Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used:
+
+1) Structure: Stores feet and inches together.
+
+2) Addition: Adds corresponding members.
+
+3) Conversion: Twelve inches equal one foot.
+
+Application: Any total of twelve or more inches is converted into feet, leaving the remainder as inches.
+
+Compilation and Execution:
+Step 1: Save the program as exp27.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp27.c -o exp27
+Step 4: Run the program:
+.\exp27.exe

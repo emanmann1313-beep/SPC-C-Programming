@@ -1,0 +1,23 @@
+Experiment No. 2.
+
+Aim: Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+Concept Used:
+
+1) Comments: // and /* */ explain code and are ignored by the compiler.
+
+2) main(): Execution begins here.
+
+3) printf(): Displays text.
+
+4) Syntax: Statements end with semicolons.
+
+Application: Escape sequence \n moves the cursor to the next line. Comments can be changed without affecting the printed message.
+
+Compilation and Execution:
+Step 1: Save the program as exp02.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp02.c -o exp02
+Step 4: Run the program:
+.\exp02.exe

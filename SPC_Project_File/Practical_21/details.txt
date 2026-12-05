@@ -1,0 +1,23 @@
+Experiment No. 21.
+
+Aim: Experiment with auto, static, register, and extern variables.
+
+Concept Used:
+
+1) auto: Default local storage duration.
+
+2) static: Retains its value between calls.
+
+3) register: Suggests fast access to a local variable.
+
+4) extern: Declares a variable defined elsewhere.
+
+Application: Storage duration determines how long a variable exists; scope determines where its name can be accessed.
+
+Compilation and Execution:
+Step 1: Save the program as exp21.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp21.c -o exp21
+Step 4: Run the program:
+.\exp21.exe

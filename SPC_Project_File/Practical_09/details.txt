@@ -1,0 +1,23 @@
+Experiment No. 9.
+
+Aim: Write a program to evaluate each of the following equations: (i) V = u + at. (ii) S = ut + ½at² (iii) T = 2*a + √b + 9c (iv) H = √(b² + p²).
+
+Concept Used:
+
+1) Expressions: Translate equations into C operators.
+
+2) Floating point: 0.5 avoids integer division.
+
+3) sqrt(): Computes square roots using math.h.
+
+4) Multiplication: Squares are calculated using x*x.
+
+Application: Operator precedence matters: multiplication is evaluated before addition unless parentheses change the order.
+
+Compilation and Execution:
+Step 1: Save the program as exp09.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp09.c -o exp09 -lm
+Step 4: Run the program:
+.\exp09.exe

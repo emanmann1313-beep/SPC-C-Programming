@@ -1,0 +1,23 @@
+Experiment No. 30.
+
+Aim: Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+Concept Used:
+
+1) string.h: Provides strlen, strcpy, strcat and strcmp.
+
+2) Menu: switch selects a string operation.
+
+3) Reverse: GCC standard C has no strrev; a loop implements its equivalent.
+
+4) Buffers: Sized to accommodate concatenation.
+
+Application: C strings end with a null character. The destination array must have enough space for the resulting string.
+
+Compilation and Execution:
+Step 1: Save the program as exp30.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp30.c -o exp30
+Step 4: Run the program:
+.\exp30.exe

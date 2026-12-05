@@ -1,0 +1,23 @@
+Experiment No. 5.
+
+Aim: Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+Concept Used:
+
+1) Data types: int, float and char store different values.
+
+2) Constants: const prevents reassignment.
+
+3) Naming: Identifiers may contain letters, digits and underscores.
+
+4) Scope: A block variable is visible only inside its block.
+
+Application: A local variable can have the same name as a variable in an outer block; the inner declaration takes precedence within that block.
+
+Compilation and Execution:
+Step 1: Save the program as exp05.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp05.c -o exp05
+Step 4: Run the program:
+.\exp05.exe

@@ -1,0 +1,21 @@
+Experiment No. 11.
+
+Aim: Create a program using while loop to print the sum of first n natural numbers.
+
+Concept Used:
+
+1) while: Repeats while a condition is true.
+
+2) Counter: Starts at one and increases.
+
+3) Accumulator: Stores the running sum.
+
+Application: The loop stops when the counter exceeds n. Initialising the sum to zero avoids using an undefined value.
+
+Compilation and Execution:
+Step 1: Save the program as exp11.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp11.c -o exp11
+Step 4: Run the program:
+.\exp11.exe

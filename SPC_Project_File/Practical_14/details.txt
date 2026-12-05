@@ -1,0 +1,21 @@
+Experiment No. 14.
+
+Aim: Implement a program to generate the Fibonacci series.
+
+Concept Used:
+
+1) Fibonacci series: Each term is the sum of the preceding two.
+
+2) Loop: Prints the requested number of terms.
+
+3) Temporary variable: Stores the next term.
+
+Application: The two previous terms must be updated only after their sum has been calculated.
+
+Compilation and Execution:
+Step 1: Save the program as exp14.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp14.c -o exp14
+Step 4: Run the program:
+.\exp14.exe

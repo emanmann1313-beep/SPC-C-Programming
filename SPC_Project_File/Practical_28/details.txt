@@ -1,0 +1,21 @@
+Experiment No. 28.
+
+Aim: Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used:
+
+1) Structure: Stores real and imaginary parts.
+
+2) Complex addition: Adds real and imaginary parts separately.
+
+3) Format: %+ displays the sign of the imaginary part.
+
+Application: The real and imaginary components are independent and can be added using ordinary arithmetic.
+
+Compilation and Execution:
+Step 1: Save the program as exp28.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp28.c -o exp28
+Step 4: Run the program:
+.\exp28.exe

@@ -1,0 +1,21 @@
+Experiment No. 25.
+
+Aim: Use array concept to find transpose of a Matrix
+
+Concept Used:
+
+1) Matrix: A two-dimensional array.
+
+2) Transpose: Interchanges rows and columns.
+
+3) Nested loops: Assign b[j][i] from a[i][j].
+
+Application: An element in row i and column j becomes the element in row j and column i.
+
+Compilation and Execution:
+Step 1: Save the program as exp25.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp25.c -o exp25
+Step 4: Run the program:
+.\exp25.exe

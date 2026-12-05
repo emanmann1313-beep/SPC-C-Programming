@@ -1,0 +1,23 @@
+Experiment No. 13.
+
+Aim: Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concept Used:
+
+1) Modulo: Finds the last digit.
+
+2) Integer division: Removes the last digit.
+
+3) Counter: Counts extracted digits.
+
+4) Reverse: Multiplies previous result by ten and adds the digit.
+
+Application: The original value is reduced one digit at a time. Multiplying the reverse by ten makes room for the next digit.
+
+Compilation and Execution:
+Step 1: Save the program as exp13.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp13.c -o exp13
+Step 4: Run the program:
+.\exp13.exe

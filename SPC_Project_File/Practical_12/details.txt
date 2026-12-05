@@ -1,0 +1,23 @@
+Experiment No. 12.
+
+Aim: Create a program to check a number is Armstrong or not using for loop.
+
+Concept Used:
+
+1) Armstrong number: Sum of digits raised to the digit count equals the number.
+
+2) Modulo: Extracts the last digit.
+
+3) Division: Removes the last digit.
+
+4) for loop: Repeats digit and power calculations.
+
+Application: The original number must be preserved because digit extraction changes the working copy.
+
+Compilation and Execution:
+Step 1: Save the program as exp12.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp12.c -o exp12
+Step 4: Run the program:
+.\exp12.exe

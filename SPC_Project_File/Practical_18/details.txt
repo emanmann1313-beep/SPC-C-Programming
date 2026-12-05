@@ -1,0 +1,23 @@
+Experiment No. 18.
+
+Aim: Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+Concept Used:
+
+1) Fibonacci: Adds the preceding two terms.
+
+2) Even numbers: Multiples of two.
+
+3) continue: Skips an iteration; break exits a loop.
+
+4) goto: Transfers control to a label.
+
+Application: A loop counter determines the number of repetitions; jump statements change the normal flow of execution.
+
+Compilation and Execution:
+Step 1: Save the program as exp18.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp18.c -o exp18
+Step 4: Run the program:
+.\exp18.exe

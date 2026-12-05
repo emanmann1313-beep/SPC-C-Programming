@@ -1,0 +1,21 @@
+Experiment No. 23.
+
+Aim: Practice while an array of integers is given, find all duplicates in the array.
+
+Concept Used:
+
+1) Array: Stores integer values.
+
+2) Nested loops: Compare each value with others.
+
+3) Flag: Prevents printing a duplicate more than once.
+
+Application: Comparing with earlier elements prevents repeated reporting of the same duplicate value.
+
+Compilation and Execution:
+Step 1: Save the program as exp23.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp23.c -o exp23
+Step 4: Run the program:
+.\exp23.exe
